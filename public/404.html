@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Renewly Redirect</title>
+  </head>
+  <body>
+    <script>
+      (function () {
+        var KEY = "renewly.redirectPath";
+        var target = window.location.pathname + window.location.search + window.location.hash;
+        try {
+          sessionStorage.setItem(KEY, target);
+        } catch (_) {
+          // Ignore storage errors. Fallback is direct root redirect.
+        }
+        window.location.replace("/");
+      })();
+    </script>
+  </body>
+</html>

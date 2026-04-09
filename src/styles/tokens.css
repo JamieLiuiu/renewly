@@ -1,0 +1,97 @@
+:root {
+  /* Layout */
+  --app-max-width: 430px;
+  --page-padding-x: 20px;
+  --section-gap: 16px;
+  --header-gap: 24px;
+  --tab-bar-height: 78px;
+
+  /* Safe area */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Page backgrounds */
+  --bg-page-home: #eef6f0;
+  --bg-page-stats: #f2f0fc;
+  --bg-page-settings: #ebf3f7;
+  --bg-page-neutral: #f6f6f3;
+
+  /* Surface and text */
+  --bg-card: #ffffff;
+  --bg-soft: #f2f4f0;
+  --bg-soft-strong: #eceff5;
+  --text-primary: #0f1e35;
+  --text-secondary: #778194;
+  --text-muted: #adb5c2;
+  --text-soft: #a4aebb;
+  --border-soft: #e7eaf1;
+  --border-lighter: #eff2f6;
+
+  /* Accent */
+  --accent-green: #83dca3;
+  --accent-lime: #d9e87f;
+  --accent-purple: #8f89f2;
+  --accent-violet: #6f66ec;
+  --accent-red: #f26e76;
+  --accent-blue: #6c76ff;
+
+  /* Radius */
+  --radius-icon-button: 20px;
+  --radius-form-row: 22px;
+  --radius-card: 26px;
+  --radius-banner: 30px;
+  --radius-sheet-top: 28px;
+  --radius-tab-pill: 20px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 10px rgba(16, 24, 40, 0.035);
+  --shadow-sheet: 0 -10px 30px rgba(11, 23, 48, 0.12);
+
+  /* Motion */
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Component tokens */
+  --icon-btn-size-md: 48px;
+  --icon-btn-size-lg: 56px;
+  --icon-btn-bg: #f6f8fb;
+  --icon-btn-bg-hover: #eff3f8;
+  --icon-btn-bg-danger: #fff1f2;
+
+  --tab-bar-bg: rgba(255, 255, 255, 0.88);
+  --tab-item-active-bg: #e8f2ec;
+  --tab-item-inactive-bg: #f3f6f9;
+
+  --banner-gradient: linear-gradient(135deg, #81e0a7 0%, #dbe97f 100%);
+
+  --segmented-bg: #e5e4f8;
+  --segmented-active-bg: #ffffff;
+  --segmented-active-text: #665de8;
+
+  --chart-track: #e9e9fb;
+  --chart-grid: #eceff5;
+  --chart-bar-muted: #dfe4f2;
+
+  --sheet-backdrop: rgba(12, 20, 34, 0.34);
+  --sheet-handle: #d7dde8;
+  --sheet-option-bg: #f4f6fa;
+  --sheet-option-active-bg: #eceffd;
+
+  --notice-success-bg: #ebf8ef;
+  --notice-success-text: #316f48;
+  --notice-error-bg: #fff2f2;
+  --notice-error-text: #b74854;
+  --notice-info-bg: #eef3ff;
+  --notice-info-text: #3f57b3;
+}
